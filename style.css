@@ -1,0 +1,131 @@
+/* Grupo: Enzo Luiz Keller Granemann, Joaquim Matheus da Silva Costa, João Vitor Lemos de Campos, 
+ Lorenzo Signorini Marques, Paulo Roberto Neto Azevedo, Pedro Henrique Andrade de Almeida. */
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.container {
+  background: white;
+  width: 360px;
+  height: 640px;
+  border: 1px solid #000;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+
+header {
+  background: orange;
+  padding: 10px;
+  text-align: center;
+}
+
+header img {
+  width: 30px;
+  vertical-align: middle;
+}
+
+header span {
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 10px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #f56a00;
+  font-weight: bold;
+}
+
+
+.container nav {
+  background: #eee;
+  padding: 8px;
+  text-align: center;
+}
+
+.container nav a {
+  color: black;
+  margin: 0 5px;
+  text-decoration: none;
+}
+
+
+button {
+  padding: 10px;
+  width: 80%;
+  border: 1px solid #000;
+  border-radius: 5px;
+  background: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
+
+
+.box-orange {
+  background: orange;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  width: 80%;
+  text-align: center;
+  margin: 10px auto;
+}
+
+.highlight-title {
+  color: white;
+  background-color: #f56a00;
+  width: 80%;
+  border: 2px solid #f56a00;
+  padding: 10px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+
+footer {
+  background: #eee;
+  padding: 8px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.option-box {
+  width: 200px;
+  border: 2px solid black;
+  padding: 10px;
+  margin: 15px auto;
+  border-radius: 5px;
+}
+.option-box a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
